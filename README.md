@@ -1,0 +1,2 @@
+# Information-Extraction-from-textual-data-using-AI-Models
+This project focuses on designing and implementing a system capable of extracting structured information from unstructured documents such as emails, PDFs, and scanned images. It leverages pre-trained Question Answering (QA) models, Large Language Models (LLMs), and alternative approaches to benchmark performance across different document types.
